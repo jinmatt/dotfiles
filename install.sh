@@ -78,6 +78,15 @@ else
     echo "Warning: mise/config.toml not found in dotfiles"
 fi
 
+# Install Spaceman config
+if [ -f "$DOTFILES_DIR/spaceman/config.toml" ]; then
+    mkdir -p "$HOME/Library/Application Support/Spaceman"
+    backup_and_link "$DOTFILES_DIR/spaceman/config.toml" "$HOME/Library/Application Support/Spaceman/config.toml"
+    echo "✓ Spaceman config installed"
+else
+    echo "Warning: spaceman/config.toml not found in dotfiles"
+fi
+
 # Install SSH config
 if [ -f "$DOTFILES_DIR/ssh/config" ]; then
     mkdir -p "$HOME/.ssh"

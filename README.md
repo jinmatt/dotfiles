@@ -8,6 +8,7 @@ My personal dotfiles managed with Git and manual symlinks.
   - Lazy.nvim plugin manager
   - Custom keymappings and options
   - Plugin configurations in `lua/configs/`
+- **spaceman/** - Spaceman tiling window manager configuration (float rules, gaps)
 - **ghostty/** - Ghostty terminal emulator configuration
   - Custom font and theme settings
   - Window padding configuration
@@ -26,6 +27,7 @@ My personal dotfiles managed with Git and manual symlinks.
 ```
 ~/dotfiles/
 ├── install.sh          # Installation script to set up symlinks
+├── spaceman/          # Spaceman window manager config
 ├── ghostty/           # Ghostty terminal configuration
 │   └── config         # Main Ghostty config file
 ├── nvim/              # Neovim configuration

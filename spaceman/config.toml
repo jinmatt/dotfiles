@@ -1,0 +1,31 @@
+# Spaceman configuration.
+version = 1
+
+[settings]
+
+[settings.gaps]
+inner = 5
+top = 5
+bottom = 5
+left = 5
+right = 5
+
+[[rules]]
+bundle_id = "com.apple.finder"
+action = "float"
+
+[[rules]]
+bundle_id = "org.openvpn.client.app"
+action = "float"
+
+[[rules]]
+bundle_id = "us.zoom.xos"
+action = "float"
+
+[[rules]]
+bundle_id = "com.granola.app"
+action = "float"
+
+[[rules]]
+bundle_id = "com.apple.dt.Devices"
+action = "float"
