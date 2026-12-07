@@ -8,7 +8,6 @@ My personal dotfiles managed with Git and manual symlinks.
   - Lazy.nvim plugin manager
   - Custom keymappings and options
   - Plugin configurations in `lua/configs/`
-- **aerospace.toml** - AeroSpace tiling window manager configuration
 - **ghostty/** - Ghostty terminal emulator configuration
   - Custom font and theme settings
   - Window padding configuration
@@ -27,7 +26,6 @@ My personal dotfiles managed with Git and manual symlinks.
 ```
 ~/dotfiles/
 ├── install.sh          # Installation script to set up symlinks
-├── aerospace.toml     # AeroSpace window manager config
 ├── ghostty/           # Ghostty terminal configuration
 │   └── config         # Main Ghostty config file
 ├── nvim/              # Neovim configuration
@@ -68,7 +66,6 @@ My personal dotfiles managed with Git and manual symlinks.
    The script will:
    - Backup any existing configs (e.g., `~/.config/nvim` → `~/.config/nvim.backup.TIMESTAMP`)
    - Create symlinks from `~/.config/nvim` to `~/dotfiles/nvim`
-   - Create symlink from `~/.aerospace.toml` to `~/dotfiles/aerospace.toml`
     - Create symlink from `~/Library/Application Support/com.mitchellh.ghostty/config` to `~/dotfiles/ghostty/config`
     - Create symlink from `~/.ssh/config` to `~/dotfiles/ssh/config`
     - Create symlink from `~/.config/1Password/ssh/agent.toml` to `~/dotfiles/1Password/ssh/agent.toml`
@@ -94,9 +91,6 @@ mv ~/.config/nvim ~/.config/nvim.backup.$(date +%Y%m%d_%H%M%S)
 
 # Create symlink for Neovim
 ln -s ~/dotfiles/nvim ~/.config/nvim
-
-# Create symlink for AeroSpace
-ln -s ~/dotfiles/aerospace.toml ~/.aerospace.toml
 
 # Create symlink for Ghostty
 mkdir -p ~/Library/Application\ Support/com.mitchellh.ghostty

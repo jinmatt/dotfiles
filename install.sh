@@ -51,14 +51,6 @@ else
     echo "Warning: zed settings or keymap not found in dotfiles"
 fi
 
-# Install aerospace config
-if [ -f "$DOTFILES_DIR/aerospace.toml" ]; then
-    backup_and_link "$DOTFILES_DIR/aerospace.toml" "$HOME/.aerospace.toml"
-    echo "✓ AeroSpace config installed"
-else
-    echo "Warning: aerospace.toml not found in dotfiles"
-fi
-
 # Install ghostty config
 if [ -f "$DOTFILES_DIR/ghostty/config" ]; then
     mkdir -p "$HOME/Library/Application Support/com.mitchellh.ghostty"

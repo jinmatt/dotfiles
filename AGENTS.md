@@ -7,7 +7,6 @@ This is a personal dotfiles repo managed with Git and symlinks.
 - `nvim/` contains a NvChad-based Neovim config.
 - `tmux/` contains tmux configuration.
 - `ghostty/` contains Ghostty terminal configuration.
-- `aerospace.toml` contains AeroSpace window manager configuration.
 - `install.sh` installs or links dotfiles into their active config paths.
 
 ## General Guidance
