@@ -3,6 +3,7 @@ node = "24"
 "npm:vercel" = "latest"
 python = "latest"
 uv = "latest"
+pnpm = "12.28.0"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node", "yarn"]
